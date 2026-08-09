@@ -1,539 +1,1428 @@
-Yes. Since your goal is **computer vision researcher/engineer**, I would not give you 100 random “OpenCV draw a rectangle” projects.
+## First: the rule for all 30 projects
 
-I checked current YouTube material. There are genuine end-to-end tutorials covering **custom dataset collection → annotation → model training → testing/inference**, full multi-project CV courses, facial recognition, LSTM-based action recognition, U-Net segmentation, DeepSORT tracking, and Vision Transformers. ([YouTube][1])
+Every project must pass these **4 gates**.
 
-**My recommendation for you: complete these 100 projects in order.**
+### Gate 1 — Data engineering
 
-One important rule:
+You do not simply download a Kaggle ZIP and start training.
 
-> **Project 1–30:** Follow the tutorial.
->
-> **Project 31–60:** Watch, close the video, then rebuild.
->
-> **Project 61–80:** Change the dataset and problem.
->
-> **Project 81–100:** Build your own architecture/pipeline and read a related paper.
-
-Otherwise you will finish 100 tutorials and still be a professional copy-paster. A rather crowded profession.
-
----
-
-# Phase 1 — CNN and Image Classification
-
-Start here because PyTorch computer-vision material commonly introduces the complete training loop through CNN image classification: dataset loading, architecture, training, validation, and model saving. ([YouTube][2])
-
-| #  | Project                            | YouTube search                                             |
-| -- | ---------------------------------- | ---------------------------------------------------------- |
-| 1  | MNIST Handwritten Digit Classifier | `MNIST CNN PyTorch project from scratch Python`            |
-| 2  | CIFAR-10 Image Classifier          | `CIFAR10 CNN PyTorch complete project`                     |
-| 3  | Cats vs Dogs Classifier            | `cats dogs deep CNN image classifier Python`               |
-| 4  | Fashion Item Classifier            | `Fashion MNIST CNN PyTorch project`                        |
-| 5  | Traffic Sign Recognition           | `traffic sign recognition CNN Python deep learning`        |
-| 6  | Plant Disease Classification       | `plant disease detection CNN Python deep learning project` |
-| 7  | Brain Tumor MRI Classification     | `brain tumor classification CNN PyTorch project`           |
-| 8  | Pneumonia X-Ray Classification     | `pneumonia detection chest xray CNN PyTorch`               |
-| 9  | Skin Cancer Image Classification   | `skin cancer classification deep learning Python project`  |
-| 10 | Waste Classification               | `waste classification CNN deep learning Python`            |
-
-**Do not skip Project 1–10.**
-
-Traffic-sign tutorials, for example, include CNN-based classification and real-time camera inference. ([YouTube][3])
-
----
-
-# Phase 2 — Transfer Learning
-
-Now stop training every network blindly from zero.
-
-| #  | Project                           | YouTube search                                           |
-| -- | --------------------------------- | -------------------------------------------------------- |
-| 11 | Cats vs Dogs with ResNet          | `ResNet transfer learning PyTorch cats dogs`             |
-| 12 | Flower Classification with ResNet | `flower classification ResNet PyTorch transfer learning` |
-| 13 | Food Image Classifier             | `food classification EfficientNet PyTorch project`       |
-| 14 | Bird Species Classification       | `bird species classification deep learning PyTorch`      |
-| 15 | Dog Breed Recognition             | `dog breed classification transfer learning PyTorch`     |
-| 16 | Crop Disease Classifier           | `crop disease EfficientNet deep learning Python`         |
-| 17 | Car Model Recognition             | `car model classification deep learning PyTorch`         |
-| 18 | Animal Species Recognition        | `animal classification transfer learning PyTorch`        |
-| 19 | Medical Image Classifier          | `medical image classification transfer learning PyTorch` |
-| 20 | Custom Image Classifier           | `deep CNN image classifier any images Python`            |
-
-A good exact tutorial here is **“Build a Deep CNN Image Classifier with ANY Images”**, which builds a custom classifier using Python, TensorFlow, and Keras. ([YouTube][4])
-
----
-
-# Phase 3 — Object Detection with YOLO
-
-This is where your real CV engineering journey starts.
-
-Current Ultralytics tooling supports several major vision task families, including object detection, segmentation, pose estimation, and classification. ([Ultralytics Docs][5])
-
-| #  | Project                       | YouTube search                                       |
-| -- | ----------------------------- | ---------------------------------------------------- |
-| 21 | Basic YOLO Object Detector    | `YOLO object detection Python complete project`      |
-| 22 | Custom YOLO Detector          | `train YOLO custom dataset complete tutorial Python` |
-| 23 | Helmet Detection              | `helmet detection YOLO Python project`               |
-| 24 | PPE Safety Detection          | `PPE detection YOLO computer vision Python`          |
-| 25 | Fire and Smoke Detection      | `fire smoke detection YOLO Python project`           |
-| 26 | Face Mask Detection           | `face mask detection deep learning Python CNN YOLO`  |
-| 27 | Pothole Detection             | `pothole detection YOLO Python complete project`     |
-| 28 | Traffic Sign Detection        | `traffic sign detection YOLO Python`                 |
-| 29 | Vehicle Detection             | `vehicle detection YOLO Python computer vision`      |
-| 30 | Wildlife Detection            | `wildlife animal detection YOLO Python`              |
-| 31 | Drone Object Detection        | `drone object detection YOLO Python project`         |
-| 32 | Construction Worker Detection | `construction PPE detection YOLO Python`             |
-| 33 | Retail Product Detection      | `retail product recognition YOLO custom dataset`     |
-| 34 | PCB Defect Detection          | `PCB defect detection YOLO deep learning`            |
-| 35 | Industrial Defect Detector    | `industrial defect detection YOLO Python project`    |
-
-## Very important exact tutorial
-
-Search:
-
-> **Train Yolov8 object detection on a custom dataset | Computer vision engineer**
-
-The tutorial explicitly covers **data collection, annotation, dataset structure, training, and testing**. ([YouTube][1])
-
-Also use:
-
-> **Full YOLO and Object Detection Tutorial from Scratch**
-
-It includes custom YOLO workflows, object tracking, small-object detection and multiple YOLO versions. ([YouTube][6])
-
----
-
-# Phase 4 — Detection + Tracking
-
-Now the question changes.
-
-Before:
-
-> What is this?
-
-Now:
-
-> What is this, and **where did it move?**
-
-YOLO plus DeepSORT and YOLO tracking tutorials are available as complete Python computer-vision builds. ([YouTube][7])
-
-| #  | Project                        | YouTube search                                    |
-| -- | ------------------------------ | ------------------------------------------------- |
-| 36 | YOLO + DeepSORT Object Tracker | `YOLOv8 DeepSORT object tracking Python`          |
-| 37 | Vehicle Tracking               | `vehicle tracking YOLO DeepSORT Python`           |
-| 38 | Vehicle Counter                | `vehicle counting YOLO tracking Python project`   |
-| 39 | People Counter                 | `people counting YOLO Python computer vision`     |
-| 40 | Line Crossing Counter          | `YOLO line crossing object counter Python`        |
-| 41 | Football Player Tracking       | `football player tracking YOLO ByteTrack Python`  |
-| 42 | Basketball Player Tracking     | `basketball tracking YOLO computer vision Python` |
-| 43 | Customer Tracking in Store     | `retail customer tracking YOLO DeepSORT`          |
-| 44 | Traffic Flow Analytics         | `traffic analysis YOLO object tracking Python`    |
-| 45 | Vehicle Speed Estimation       | `vehicle speed estimation YOLO Python project`    |
-
-There is a full vehicle tracking/counting tutorial and a football-player YOLO + ByteTrack build on YouTube. ([YouTube][8])
-
----
-
-# Phase 5 — Face AI
-
-| #  | Project                    | YouTube search                                              |
-| -- | -------------------------- | ----------------------------------------------------------- |
-| 46 | Face Detection             | `deep face detection Python TensorFlow project`             |
-| 47 | Face Recognition           | `deep facial recognition app Python deep learning`          |
-| 48 | Face Attendance System     | `deep learning face recognition attendance Python`          |
-| 49 | Facial Emotion Recognition | `facial emotion recognition CNN TensorFlow Python`          |
-| 50 | Age Estimation             | `age estimation deep learning OpenCV Python project`        |
-| 51 | Gender Classification      | `gender classification CNN computer vision Python`          |
-| 52 | Face Anti-Spoofing         | `face anti spoofing deep learning Python project`           |
-| 53 | Drowsiness Detection       | `deep drowsiness detection YOLO PyTorch Python`             |
-| 54 | Head Pose Estimation       | `head pose estimation deep learning computer vision Python` |
-| 55 | Gaze Estimation            | `gaze estimation deep learning Python computer vision`      |
-
-## Strong exact course
-
-Nicholas Renotte has a multi-part **Deep Facial Recognition App** project that goes from the paper/concept into code and data collection. ([YouTube][9])
-
-For drowsiness detection, there are step-by-step real-time camera projects using transfer learning and YOLO/PyTorch-oriented workflows. ([YouTube][10])
-
----
-
-# Phase 6 — Human Pose and Action Recognition
-
-This is an important specialization.
-
-You are no longer processing a single image only.
-
-You start learning:
+Do:
 
 ```text
-Frame 1
-   ↓
-Frame 2
-   ↓
-Frame 3
-   ↓
-Temporal sequence
-   ↓
-Action
+Problem definition
+↓
+Define classes / annotation policy
+↓
+Collect public + your own data
+↓
+Remove duplicates/corrupt samples
+↓
+Label some data yourself
+↓
+Annotation QA
+↓
+Create train / validation / test sets
+↓
+Version dataset
 ```
 
-| #  | Project                    | YouTube search                                              |
-| -- | -------------------------- | ----------------------------------------------------------- |
-| 56 | Human Pose Estimation      | `human pose estimation deep learning Python project`        |
-| 57 | Exercise Rep Counter       | `AI exercise counter pose estimation Python`                |
-| 58 | Push-Up Counter            | `pushup counter pose detection Python computer vision`      |
-| 59 | Squat Counter              | `squat counter pose estimation Python`                      |
-| 60 | Posture Correction System  | `posture detection computer vision Python AI`               |
-| 61 | Sign Language Recognition  | `sign language action recognition LSTM Python`              |
-| 62 | Human Activity Recognition | `human activity recognition CNN LSTM video Python`          |
-| 63 | Fall Detection             | `fall detection pose estimation deep learning Python`       |
-| 64 | Violence Detection         | `violence detection video deep learning CNN LSTM Python`    |
-| 65 | Lip Reading AI             | `deep learning lip reading Python project Nicholas Renotte` |
+Label types will change with the problem:
 
-## You absolutely should build #61
+```text
+Classification → image-level class
+Detection      → bounding boxes
+Segmentation   → masks/polygons
+Pose           → keypoints
+Tracking       → boxes + object IDs
+Action         → video/clip labels
+OCR            → region + transcription
+Geospatial     → masks/polygons/change labels
+```
 
-Search:
+Label Studio currently provides interfaces for classification, bounding boxes, segmentation, keypoints, OCR, video and other CV annotation tasks, so one annotation tool can cover much of this roadmap. ([Label Studio][1])
 
-> **Sign Language Detection using ACTION RECOGNITION with Python | LSTM Deep Learning Model**
+### Gate 2 — ML experimentation
 
-The project uses keypoints and an LSTM-oriented action-recognition pipeline. ([YouTube][11])
+Your real ML loop should be:
 
-For general video activity recognition, CNN + LSTM project tutorials are also available. ([YouTube][12])
+```text
+baseline
+↓
+train
+↓
+validation
+↓
+metrics
+↓
+inspect failures
+↓
+identify failure category
+↓
+fix data/model/augmentation
+↓
+experiment again
+↓
+final test set ONCE
+```
 
-And project #65:
+PyTorch's current training material explicitly separates datasets/data loading, modeling, optimization and model saving into a complete ML workflow. ([PyTorch Documentation][2])
 
-> **Build a Deep Learning Model that can LIP READ using Python**
+Use MLflow from early projects rather than keeping results in filenames such as `best-final-v2-really-final.pt`. MLflow can record parameters, metrics, artifacts, dataset metadata and model versions. ([MLflow AI Platform][3])
 
-([YouTube][13])
+### Gate 3 — ML engineering
 
-This one is particularly good for you because it moves beyond basic image classification.
+Your repository should evolve from the structure you already had in the previous roadmap: separate datasets, models, training, evaluation, inference, tests and deployment instead of one giant notebook. 
+
+Use roughly:
+
+```text
+project/
+├── configs/
+├── data/
+│   ├── raw/
+│   ├── annotations/
+│   ├── processed/
+│   └── splits/
+├── notebooks/
+├── src/
+│   ├── data/
+│   ├── models/
+│   ├── training/
+│   ├── evaluation/
+│   ├── inference/
+│   └── utils/
+├── tests/
+├── scripts/
+├── train.py
+├── evaluate.py
+├── predict.py
+├── Dockerfile
+├── pyproject.toml
+└── README.md
+```
+
+Version large data/model artifacts instead of silently replacing them. DVC is designed around applying version-control practices to ML data and artifacts. ([DVC][4])
+
+### Gate 4 — Product engineering
+
+For the stronger projects:
+
+```text
+trained model
+↓
+export
+↓
+ONNX
+↓
+inference service
+↓
+FastAPI
+↓
+Docker
+↓
+frontend/dashboard
+↓
+database/object storage
+↓
+logs + latency metrics
+↓
+prediction feedback
+↓
+new labeled data
+↓
+retraining
+```
+
+ONNX Runtime supports exported PyTorch models for cross-platform inference. For larger GPU-serving systems, Triton adds HTTP/gRPC serving, batching, model management, health endpoints and inference metrics. ([ONNX Runtime][5]) FastAPI's official deployment documentation covers containerized API deployment with Docker. ([FastAPI][6])
 
 ---
 
-# Phase 7 — Image Segmentation
+# Your 30 projects
 
-Now understand this difference:
+## Phase 1 — Learn the complete ML lifecycle
 
-### Classification
+### Projects 1–6
 
-```text
-Image → Dog
-```
+Do not waste this phase on MNIST ten different ways.
 
-### Detection
+### 1. Waste Sorting AI
 
-```text
-Image → Dog + bounding box
-```
+**Problem:** classify recyclable waste.
 
-### Segmentation
+**Data/labeling:** plastic, glass, cardboard, metal, paper, organic, unknown. Start with public data, then photograph and manually label your own samples.
 
-```text
-Image → exact dog pixels
-```
+**ML:** CNN baseline → transfer learning ResNet/EfficientNet → augmentations → class-imbalance analysis.
 
-| #  | Project                  | YouTube search                                             |
-| -- | ------------------------ | ---------------------------------------------------------- |
-| 66 | U-Net from Scratch       | `PyTorch image segmentation U-Net everything from scratch` |
-| 67 | Car Segmentation         | `Carvana U-Net PyTorch segmentation project`               |
-| 68 | Road Segmentation        | `road segmentation YOLO U-Net Python project`              |
-| 69 | Brain Tumor Segmentation | `brain tumor segmentation U-Net PyTorch project`           |
-| 70 | Lung Segmentation        | `lung segmentation U-Net deep learning Python`             |
-| 71 | Polyp Segmentation       | `polyp segmentation U-Net PyTorch project`                 |
-| 72 | Cell Nuclei Segmentation | `cell nuclei segmentation U-Net Python deep learning`      |
-| 73 | Crop Segmentation        | `crop segmentation U-Net deep learning Python`             |
-| 74 | Crack Segmentation       | `crack segmentation deep learning U-Net Python`            |
-| 75 | Flood Water Segmentation | `flood segmentation satellite image U-Net Python`          |
+**Metrics:** macro F1, per-class precision/recall, confusion matrix.
 
-## Exact tutorial I recommend
+**Product:** web page where a user uploads a photo and receives category + confidence.
 
-> **PyTorch Image Segmentation Tutorial with U-NET: everything from scratch baby**
-
-It covers U-Net implementation, dataset setup, training, and supporting utilities using the Carvana segmentation dataset. ([YouTube][14])
-
-For road segmentation, a custom YOLO segmentation project is also available. ([YouTube][15])
-
-For brain MRI:
-
-> `Brain Tumor Segmentation System Using PyTorch & UNet`
-
-([YouTube][16])
+**You learn:** complete classification lifecycle.
 
 ---
 
-# Phase 8 — Geospatial and Satellite Computer Vision
+### 2. Plant Disease Diagnosis
 
-**Hashim, this phase is especially important for you.**
+**Problem:** image → plant disease class.
 
-Because you already want to build **Epoch Earth** and have discussed satellite/geospatial systems.
+**Data:** combine a public plant dataset with real outdoor photos.
 
-| #  | Project                               | YouTube search                                              |
-| -- | ------------------------------------- | ----------------------------------------------------------- |
-| 76 | Satellite Land Cover Classification   | `satellite land cover classification deep learning PyTorch` |
-| 77 | Satellite Image Segmentation          | `satellite image segmentation U-Net PyTorch Python`         |
-| 78 | Road Extraction from Satellite Images | `road extraction satellite imagery U-Net deep learning`     |
-| 79 | Building Detection                    | `building detection satellite images YOLO Python`           |
-| 80 | Water Body Segmentation               | `water segmentation satellite imagery U-Net Python`         |
-| 81 | Forest Detection                      | `forest classification satellite imagery deep learning`     |
-| 82 | Deforestation Detection               | `deforestation detection satellite deep learning Python`    |
-| 83 | Flood Mapping                         | `flood mapping satellite imagery deep learning Python`      |
-| 84 | Crop Type Classification              | `crop classification satellite imagery CNN Python`          |
-| 85 | Change Detection                      | `satellite change detection deep learning PyTorch project`  |
+**Important challenge:** backgrounds, lighting and camera differences.
 
-Satellite deep-learning collections include PyTorch/U-Net land-cover segmentation, road segmentation, and other remote-sensing pipelines. ([GitHub][17])
+**ML loop:** baseline → transfer learning → augmentation → failure analysis by plant/disease.
 
-### My strong recommendation
+**Product:** mobile-friendly image-upload application.
 
-When you reach Project #78, use:
-
-```text
-Input:
-Sentinel-2 / aerial imagery
-
-Model:
-U-Net
-
-Output:
-Road segmentation mask
-```
-
-Then build:
-
-```text
-GeoTIFF
-   ↓
-Python preprocessing
-   ↓
-Image tiles
-   ↓
-U-Net
-   ↓
-Road mask
-   ↓
-Vectorization
-   ↓
-GeoJSON
-   ↓
-Mapbox
-```
-
-That is a **real Hashim-level project**, not another cat versus dog notebook.
+**You learn:** domain shift.
 
 ---
 
-# Phase 9 — OCR and Document Vision
+### 3. Industrial Defect Classification
 
-| #  | Project                            | YouTube search                                           |
-| -- | ---------------------------------- | -------------------------------------------------------- |
-| 86 | Automatic Number Plate Recognition | `automatic number plate recognition YOLO EasyOCR Python` |
-| 87 | Handwritten Digit OCR              | `CNN OCR PyTorch handwritten digits Python`              |
-| 88 | Handwritten Text Recognition       | `handwritten text recognition deep learning Python CRNN` |
-| 89 | Receipt OCR                        | `receipt OCR deep learning Python project`               |
-| 90 | Invoice AI                         | `invoice extraction computer vision OCR Python project`  |
-| 91 | ID Card Reader                     | `ID card OCR YOLO EasyOCR Python`                        |
-| 92 | Meter Reading AI                   | `meter reading OCR YOLO Python computer vision`          |
+Example:
 
-A complete number-plate recognition tutorial using Python, YOLO, and EasyOCR is available from Computer Vision Engineer. ([YouTube][18])
+```text
+normal
+scratch
+dent
+contamination
+crack
+```
 
-For your portfolio, change it to:
+Collect or use industrial surface imagery.
 
-> **Pakistan Number Plate Recognition System**
+Manually review difficult examples.
+
+**Product:** quality-control dashboard.
+
+**You learn:** false negatives matter differently from false positives.
+
+This becomes preparation for one of your flagship systems.
+
+---
+
+### 4. Food Recognition System
+
+Instead of merely:
+
+```text
+image → pizza
+```
+
+build:
+
+```text
+image
+↓
+food category
+↓
+top-3 predictions
+↓
+confidence
+↓
+unknown/reject mechanism
+```
+
+**You learn:** confidence calibration and open-world behavior.
+
+---
+
+### 5. Traffic Sign Recognition
+
+Use classification first.
+
+Then deliberately test:
+
+* darkness
+* blur
+* rotation
+* occlusion
+* tiny signs
+* unusual camera angles
+
+**Product:** webcam/video inference.
+
+**You learn:** robustness testing.
+
+---
+
+### 6. Visual Similarity Search
+
+This is your transition away from plain classifiers.
+
+```text
+product image
+↓
+embedding
+↓
+vector search
+↓
+similar products
+```
+
+Use a pretrained vision encoder such as CLIP.
+
+**Product:** upload a shoe/chair/product image → retrieve visually similar items.
+
+**You learn:** embeddings, nearest-neighbor retrieval and ranking.
+
+---
+
+# Phase 2 — Detection + real video systems
+
+### Projects 7–15
+
+Ultralytics currently exposes detection, segmentation, pose and tracking workflows, making this phase suitable for learning a consistent modern CV toolchain. ([Ultralytics Docs][7])
+
+### 7. Custom Object Detector From Your Own Dataset
+
+This is mandatory.
+
+Choose 4–8 physical objects yourself.
+
+Example:
+
+```text
+bottle
+cup
+keyboard
+mouse
+phone
+headphones
+```
+
+Collect images yourself.
+
+Annotate **bounding boxes yourself**.
+
+Then:
+
+```text
+annotation v1
+↓
+train
+↓
+inspect bad detections
+↓
+collect hard examples
+↓
+annotation v2
+↓
+retrain
+```
+
+**You learn:** the real detection data loop.
+
+---
+
+### 8. PPE Safety Detection
+
+Detect:
+
+```text
+person
+helmet
+vest
+boots
+```
+
+Then implement business rules:
+
+```text
+person + no helmet → violation
+person + no vest   → violation
+```
+
+Not merely detection.
+
+**Product:** safety-monitoring dashboard with violations and timestamps.
+
+---
+
+### 9. Fire + Smoke Detection
+
+Train a custom detector.
+
+Spend serious effort collecting:
+
+```text
+fire
+smoke
+fog
+cloud
+sunlight
+steam
+red objects
+```
+
+Negative samples matter enormously here.
+
+**Product:** RTSP/video monitoring + alert event generation.
+
+**You learn:** false-positive reduction.
+
+---
+
+### 10. Pothole Detection System
+
+Collect road imagery.
+
+Annotate bounding boxes.
+
+Test across:
+
+* daytime
+* rain
+* shadows
+* different roads
+* small potholes
+
+**Product:** upload road survey/video → detected potholes + severity list.
+
+---
+
+### 11. Retail Shelf Product Detector
+
+Detect products on store shelves.
+
+Difficulty:
+
+```text
+many objects
+small objects
+occlusion
+similar packaging
+dense scenes
+```
+
+**Product:** inventory count and missing-stock dashboard.
+
+---
+
+### 12. Industrial Defect Detector
+
+Move Project 3 from:
+
+```text
+whole image → defect
+```
+
+to:
+
+```text
+image → exact defect location
+```
+
+Classes could include:
+
+```text
+crack
+scratch
+dent
+contamination
+missing-part
+```
+
+Label Studio specifically supports bounding-box annotation workflows for quality-control defects. ([Label Studio][8])
+
+---
+
+### 13. Vehicle Detection + Tracking
 
 Pipeline:
 
 ```text
-Camera
-  ↓
-YOLO plate detector
-  ↓
-Crop plate
-  ↓
-Perspective correction
-  ↓
+video
+↓
+vehicle detection
+↓
+ByteTrack / BoT-SORT
+↓
+persistent vehicle ID
+↓
+trajectory
+```
+
+Ultralytics' current tracking workflow supports both ByteTrack and BoT-SORT. ([Ultralytics Docs][9])
+
+**You learn:** temporal CV.
+
+---
+
+### 14. Traffic Counter + Analytics
+
+Extend #13.
+
+Now create:
+
+```text
+car count
+truck count
+motorbike count
+direction
+lane
+entry/exit
+time-of-day statistics
+```
+
+**Product:** real dashboard, not just OpenCV text painted over a video.
+
+---
+
+### 15. Vehicle Speed Estimation
+
+Pipeline:
+
+```text
+detection
+↓
+tracking
+↓
+camera calibration
+↓
+movement
+↓
+pixel → world coordinates
+↓
+speed estimate
+```
+
+This teaches you that a CV product often contains **geometry and domain logic around the neural network**.
+
+---
+
+# Phase 3 — Segmentation, pose, temporal vision, OCR
+
+### Projects 16–23
+
+### 16. Road/Lane Segmentation
+
+Manually annotate masks/polygons for some of your dataset.
+
+Train:
+
+```text
+baseline U-Net
+vs
+pretrained segmentation model
+```
+
+Metrics:
+
+```text
+IoU
+Dice
+precision
+recall
+```
+
+**Product:** road-scene segmentation API.
+
+---
+
+### 17. Crack Segmentation
+
+Instead of bounding boxes:
+
+```text
+exact crack pixels
+```
+
+Thin objects make this substantially harder.
+
+**You learn:** masks, class imbalance and boundary quality.
+
+---
+
+### 18. Building Segmentation From Satellite Images
+
+Input:
+
+```text
+satellite/aerial image
+```
+
+Output:
+
+```text
+building masks
+```
+
+Then:
+
+```text
+mask
+↓
+polygonization
+↓
+GeoJSON
+↓
+map
+```
+
+Now you are combining CV + GIS rather than stopping at a notebook.
+
+---
+
+### 19. Flood/Water Segmentation
+
+Use satellite imagery from different dates.
+
+Train water segmentation.
+
+Then calculate:
+
+```text
+area before
+area after
+new flooded region
+estimated affected area
+```
+
+**Product:** map-based monitoring application.
+
+---
+
+### 20. Exercise Form Coach
+
+Use pose estimation.
+
+Keypoints are the natural annotation/output structure for pose problems. ([Ultralytics Docs][10])
+
+Start:
+
+```text
+person
+↓
+body keypoints
+↓
+joint angles
+↓
+exercise state
+↓
+rep counter
+```
+
+Then add:
+
+```text
+incorrect posture
+partial repetition
+too shallow
+```
+
+**Product:** browser/webcam exercise coach.
+
+---
+
+### 21. Fall Detection
+
+Don't solve this as one-frame classification.
+
+Use:
+
+```text
+video
+↓
+pose/keypoints
+↓
+temporal sequence
+↓
+fall probability
+```
+
+Create hard negatives:
+
+```text
+sitting
+lying intentionally
+bending
+tying shoes
+picking object up
+```
+
+**You learn:** temporal false-positive analysis.
+
+---
+
+### 22. Sign-Language Action Recognition
+
+Pipeline:
+
+```text
+video
+↓
+hand/body keypoints or frame features
+↓
+sequence
+↓
+LSTM / Transformer
+↓
+gesture/action
+```
+
+This replaces several redundant pose-counter projects from the original 100-project plan.
+
+---
+
+### 23. Pakistan Number Plate Recognition
+
+This should be much more than EasyOCR.
+
+```text
+camera
+↓
+vehicle detector
+↓
+plate detector
+↓
+perspective correction
+↓
 OCR
-  ↓
-Plate validation
-  ↓
-Database
-  ↓
-Vehicle history API
+↓
+format validation
+↓
+confidence filtering
+↓
+database
 ```
 
-That is much more useful than copying the tutorial exactly.
-
----
-
-# Phase 10 — Vision Transformers and Modern CV
-
-Now enter modern computer vision.
-
-| #   | Project                             | YouTube search                                             |
-| --- | ----------------------------------- | ---------------------------------------------------------- |
-| 93  | Vision Transformer Image Classifier | `Vision Transformer image classification PyTorch project`  |
-| 94  | ViT from Scratch                    | `Vision Transformer from scratch PyTorch computer vision`  |
-| 95  | CLIP Image Search Engine            | `CLIP semantic image search Python project`                |
-| 96  | Zero-Shot Image Classification      | `CLIP zero shot image classification Python`               |
-| 97  | SAM Image Segmentation App          | `Segment Anything SAM Python computer vision project`      |
-| 98  | Image Caption Generator             | `image captioning CNN LSTM PyTorch Python project`         |
-| 99  | Visual Question Answering System    | `visual question answering computer vision Python project` |
-| 100 | Production Vision AI Platform       | `YOLO FastAPI Docker computer vision deployment project`   |
-
-There are current project tutorials for ViT image classification and implementing ViT from scratch in PyTorch. ([YouTube][19])
-
----
-
-# The 10 projects I most strongly recommend for you
-
-Do **not** randomly choose projects.
-
-Based on your goal of becoming a **computer vision specialist/researcher and eventually building a CV company**, my top 10 for you are:
-
-| Priority | Project                             |
-| -------- | ----------------------------------- |
-| 🥇 1     | Satellite Road Segmentation         |
-| 🥈 2     | Custom YOLO Object Detector         |
-| 🥉 3     | YOLO + DeepSORT Tracking            |
-| 4        | Pakistan Number Plate Recognition   |
-| 5        | U-Net from Scratch                  |
-| 6        | Human Action Recognition CNN + LSTM |
-| 7        | Deep Facial Recognition from Paper  |
-| 8        | Vision Transformer from Scratch     |
-| 9        | Satellite Change Detection          |
-| 10       | Production Vision AI Platform       |
-
----
-
-# The exact order I want you to follow
+Label:
 
 ```text
-PROJECT 1–10
-CNN
-↓
-Understand training loop
+vehicle boxes
+plate boxes
+plate transcription
+```
 
-PROJECT 11–20
-Transfer Learning
-↓
-Understand pretrained models
+This project becomes one of your **three flagships**.
 
-PROJECT 21–35
-YOLO
-↓
-Object Detection
+---
 
-PROJECT 36–45
-DeepSORT / ByteTrack
-↓
-Video Tracking
+# Phase 4 — Advanced product systems
 
-PROJECT 46–55
-Face AI
-↓
-Embeddings and recognition
+### Projects 24–30
 
-PROJECT 56–65
-Pose + LSTM
-↓
-Temporal Computer Vision
+These seven should feel like small companies could actually use them.
 
-PROJECT 66–75
-U-Net
-↓
-Segmentation
+### 24. Invoice/Receipt Understanding
 
-PROJECT 76–85
-Satellite Computer Vision
-↓
-Your specialization starts
+Pipeline:
 
-PROJECT 86–92
+```text
+PDF/image
+↓
+document preprocessing
+↓
+text detection
+↓
 OCR
 ↓
-Multi-model CV pipelines
-
-PROJECT 93–100
-ViT + CLIP + SAM + Deployment
+layout understanding
 ↓
-Modern Computer Vision Engineer
+field extraction
+↓
+structured JSON
 ```
 
-## My honest recommendation for you
+Extract:
 
-**Do not aim to “finish 100 YouTube projects.”**
-
-Aim to do this:
-
-```text
-30 tutorial projects
-+
-30 rebuilt without tutorial
-+
-20 custom dataset projects
-+
-10 paper implementation projects
-+
-10 production projects
-=
-100 serious CV projects
+```json
+{
+  "invoice_number": "...",
+  "vendor": "...",
+  "date": "...",
+  "subtotal": 0,
+  "tax": 0,
+  "total": 0,
+  "items": []
+}
 ```
 
-For **every single project**, your GitHub repository should contain:
+Label Studio's document interfaces support regions, transcription, tables and document classifications. ([Label Studio][11])
+
+**Product:** upload invoices → downloadable structured data.
+
+---
+
+### 25. ID/Document Reader
+
+Detect:
 
 ```text
-project-name/
+document
+photo
+name
+ID number
+date fields
+```
+
+Then OCR.
+
+Add:
+
+```text
+perspective correction
+blur detection
+glare detection
+cropping quality
+```
+
+**You learn:** preprocessing pipelines.
+
+Do not turn this into an identity-surveillance product; keep it document-processing focused.
+
+---
+
+### 26. Sports Analytics
+
+Choose football.
+
+Pipeline:
+
+```text
+video
+↓
+player detection
+↓
+ball detection
+↓
+tracking
+↓
+team classification
+↓
+field calibration
+↓
+trajectories
+↓
+statistics
+```
+
+Outputs:
+
+```text
+possession
+heatmaps
+player movement
+distance travelled
+passes
+```
+
+This is a serious CV engineering project.
+
+---
+
+### 27. Industrial Visual Anomaly Detection
+
+Now assume you don't have labels for every possible defect.
+
+Learn:
+
+```text
+normal examples
+↓
+feature learning
+↓
+anomaly score
+↓
+anomaly localization
+```
+
+Compare it with your supervised defect detector.
+
+**You learn:** anomaly detection versus supervised detection.
+
+---
+
+### 28. Semantic Image Search Platform
+
+Take #6 to product level.
+
+Architecture:
+
+```text
+image upload
+↓
+CLIP embedding
+↓
+vector DB
+↓
+nearest-neighbour search
+↓
+rank
+↓
+results
+```
+
+Support both:
+
+```text
+image → similar images
+text  → images
+```
+
+Example:
+
+> "modern red chair with wooden legs"
+
+**Product:** searchable private image library.
+
+---
+
+### 29. Satellite Change Detection Platform
+
+Input:
+
+```text
+Location
++
+Image at T1
++
+Image at T2
+```
+
+Output:
+
+```text
+new buildings
+removed buildings
+road changes
+water changes
+vegetation changes
+```
+
+Pipeline:
+
+```text
+imagery
+↓
+alignment
+↓
+tiling
+↓
+model
+↓
+change mask
+↓
+vectorization
+↓
+GeoJSON
+↓
+interactive map
+```
+
+This becomes flagship #3.
+
+---
+
+### 30. Multi-Camera Vision AI Platform
+
+Your final project integrates what the previous 29 taught you.
+
+A user should be able to:
+
+```text
+create workspace
+↓
+connect/upload camera
+↓
+select model
+↓
+configure zones
+↓
+run inference
+↓
+view detections
+↓
+search events
+↓
+review false predictions
+↓
+correct annotation
+↓
+send corrections to training dataset
+```
+
+Support at least:
+
+```text
+person detection
+vehicle detection
+tracking
+line crossing
+zone occupancy
+alerts
+```
+
+This is your **capstone**, not another model-training exercise.
+
+---
+
+# How you should split datasets
+
+Do **not** automatically randomly split every dataset.
+
+A good starting point is:
+
+```text
+Training     70%
+Validation   15%
+Test         15%
+```
+
+but **what you separate matters more than the exact percentages**.
+
+### Classification
+
+Use stratification where appropriate:
+
+```text
+70 / 15 / 15
+```
+
+Keep class distribution reasonably represented across splits.
+
+Scikit-learn provides stratified random splitting directly through its model-selection utilities. ([Scikit-learn][12])
+
+### Detection / segmentation
+
+Split by **source**, not merely image.
+
+For example:
+
+```text
+camera A → training
+camera B → validation
+camera C → test
+```
+
+when you want to know whether the system generalizes to new cameras.
+
+### Video
+
+Never do this:
+
+```text
+video.mp4
+
+frame001 → train
+frame002 → test
+frame003 → train
+frame004 → val
+```
+
+Those frames are nearly the same scene.
+
+Instead:
+
+```text
+video 1-7 → train
+video 8   → val
+video 9-10 → test
+```
+
+Group-based splitting exists specifically to keep related samples together rather than scattering the same group across train/test partitions. ([Scikit-learn][13])
+
+### OCR
+
+Split by:
+
+```text
+document
+template
+company/customer
+```
+
+rather than random crops from the same document.
+
+### Satellite
+
+Split geographically:
+
+```text
+Region A/B/C → train
+Region D     → validation
+Region E     → test
+```
+
+For change detection, also consider temporal separation.
+
+That gives you a much more honest test.
+
+---
+
+# Your proper ML loop
+
+For **every one of these 30**, keep this loop:
+
+```text
+              ┌──────────────┐
+              │ Collect Data │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │ Label / QA   │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │ Version Data │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │ Train Model  │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │ Validate     │
+              └──────┬───────┘
+                     ↓
+              ┌──────────────┐
+              │ Error Analyse│
+              └──────┬───────┘
+                     ↓
+            Bad cases?
+               ↙         ↘
+             YES          NO
+              ↓            ↓
+       Collect/label      Test
+       more examples       ↓
+              │        Register model
+              └──────→     ↓
+                         Deploy
+                           ↓
+                        Monitor
+                           ↓
+                     Collect failures
+                           ↓
+                        Retrain
+```
+
+MLflow is appropriate for the experiment/model portion of this loop because it records runs, parameters, metrics and artifacts and provides a model registry for lifecycle/version management. ([MLflow AI Platform][3])
+
+Also save random seeds/configuration. PyTorch notes that perfect reproducibility across platforms/releases isn't guaranteed, but controlling randomness and deterministic behavior improves repeatability during development and debugging. ([PyTorch Documentation][14])
+
+---
+
+# The 3 projects I want you to take completely to production
+
+Do **all 30** as serious ML repositories.
+
+But don't try to build thirty SaaS products. That would turn learning into infrastructure maintenance.
+
+Take only these **three** completely through production.
+
+## #1 — Industrial Visual Inspection Platform
+
+Combine:
+
+```text
+Project 3
++
+Project 12
++
+Project 17
++
+Project 27
+```
+
+Final product:
+
+```text
+Camera/image
+↓
+quality inspection
+↓
+defect detection
+↓
+defect segmentation
+↓
+anomaly detection
+↓
+PASS / FAIL
+↓
+inspection history
+↓
+dashboard
+```
+
+Build:
+
+* authentication
+* dataset management
+* annotation
+* model training
+* MLflow
+* model registry
+* FastAPI
+* ONNX
+* Docker
+* PostgreSQL
+* object storage
+* dashboard
+* prediction logs
+* latency monitoring
+* false-prediction review
+* feedback dataset
+* retraining pipeline
+
+**This is probably your strongest general CV-engineer portfolio project.**
+
+---
+
+# #2 — Pakistan ANPR + Traffic Analytics Platform
+
+Combine:
+
+```text
+Project 13
++
+Project 14
++
+Project 15
++
+Project 23
+```
+
+Architecture:
+
+```text
+RTSP camera
+      ↓
+vehicle detector
+      ↓
+tracker
+      ├────────────→ counting
+      ├────────────→ speed
+      └────────────→ plate detector
+                         ↓
+                       OCR
+                         ↓
+                    validation
+                         ↓
+                     database
+```
+
+Dashboard:
+
+```text
+Live cameras
+Vehicles today
+Vehicle types
+Traffic/hour
+Detected plates
+Search by plate
+Events
+Confidence
+Snapshots
+```
+
+This teaches **detection + tracking + OCR + streaming + backend engineering** in one system.
+
+---
+
+# #3 — Satellite Change Intelligence Platform
+
+Combine:
+
+```text
+Project 18
++
+Project 19
++
+Project 29
+```
+
+Architecture:
+
+```text
+Satellite imagery T1/T2
+↓
+geospatial preprocessing
+↓
+tile generation
+↓
+segmentation/change model
+↓
+postprocessing
+↓
+polygon/vector generation
+↓
+GeoJSON
+↓
+PostGIS
+↓
+map frontend
+```
+
+Product:
+
+```text
+Choose area
+Choose dates
+        ↓
+"Analyse"
+        ↓
+Map highlights changes
+
++42 buildings
+-3 buildings
++1.8 km road
+12.4 hectares flooded
+```
+
+This demonstrates considerably more engineering depth than another generic YOLO demo.
+
+---
+
+# How far to take the other 27
+
+This distinction matters.
+
+### Projects 1–6
+
+```text
+Data
+✓
+
+Training
+✓
+
+Evaluation
+✓
+
+MLflow
+✓
+
+Docker API
+optional
+
+Public deployment
+not necessary
+```
+
+### Projects 7–15
+
+```text
+Custom labels
+✓
+
+Proper splits
+✓
+
+Experiment tracking
+✓
+
+Inference pipeline
+✓
+
+Docker
+✓
+
+Small demo UI
+✓
+
+24/7 production hosting
+not necessary
+```
+
+### Projects 16–23
+
+```text
+Data pipeline
+✓
+
+Labeling
+✓
+
+Baseline comparison
+✓
+
+Error analysis
+✓
+
+API
+✓
+
+Demo
+✓
+```
+
+### Projects 24–30
+
+These should become much closer to real software:
+
+```text
+backend
+frontend
+database
+model service
+Docker
+CI/CD
+tests
+monitoring
+model versioning
+data versioning
+documentation
+```
+
+And **Projects #12/#27 combined, #23, and #29** are the three I'd turn into polished, publicly demonstrable production systems.
+
+---
+
+# Your actual roadmap
+
+Forget:
+
+```text
+100 projects
+```
+
+Do:
+
+```text
+30 serious projects
 │
-├── README.md
-├── requirements.txt
-├── configs/
-├── data/
-├── notebooks/
-├── src/
-│   ├── datasets/
-│   ├── models/
-│   ├── training/
-│   ├── evaluation/
-│   └── inference/
-├── train.py
-├── evaluate.py
-├── inference.py
-├── tests/
-├── Dockerfile
-└── results/
+├── 6   Core ML/CV
+├── 9   Detection + tracking
+├── 8   Segmentation/pose/OCR/video
+└── 7   Advanced/product CV
 ```
 
-And your README must answer:
+And within them:
 
 ```text
-1. What problem am I solving?
-2. What is the dataset?
-3. How did I preprocess data?
-4. Which model did I use?
-5. Why this model?
-6. What is the loss function?
-7. Which optimizer?
-8. Which metrics?
-9. What failed?
-10. What did I improve?
-11. How can the model be deployed?
+30
+│
+├── every project:
+│   data + labels + splits + training + evaluation
+│
+├── ~15:
+│   proper inference application
+│
+├── ~7:
+│   Docker/API/demo
+│
+└── 3:
+    FULL PRODUCTION
+    ↓
+    Industrial Inspection
+    ANPR + Traffic
+    Satellite Change Intelligence
 ```
 
-**This is the road I would personally put you on:** first complete Projects **1–30**, but after #30, stop blindly following YouTube. From #31 onward, rebuild and modify. Your backend background already gives you an advantage; the missing muscle is model training, visual-data pipelines, experimentation, and CV reasoning.
+That portfolio is far more valuable than 100 tutorial repositories. It forces you to practice the part of computer vision that tutorials often hide: **dataset design → annotation → leakage-safe splitting → experimentation → error analysis → inference engineering → deployment → monitoring → feedback → retraining.**
 
-[1]: https://www.youtube.com/watch?v=m9fH9OWn8YM&utm_source=chatgpt.com "Train Yolov8 object detection on a custom dataset | Step by ..."
-[2]: https://www.youtube.com/watch?v=CtzfbUwrYGI&utm_source=chatgpt.com "Image Classification CNN in PyTorch"
-[3]: https://www.youtube.com/watch?v=SWaYRyi0TTs&utm_source=chatgpt.com "Traffic Signs Classification Using Convolution Neural ..."
-[4]: https://www.youtube.com/watch?v=jztwpsIzEGc&utm_source=chatgpt.com "Build a Deep CNN Image Classifier with ANY Images"
-[5]: https://docs.ultralytics.com/tasks/detect?utm_source=chatgpt.com "Object Detection"
-[6]: https://www.youtube.com/watch?v=N3adGK66myE&utm_source=chatgpt.com "Full YOLO and Object Detection Tutorial from Scratch"
-[7]: https://www.youtube.com/watch?v=jIRRuGN0j5E&utm_source=chatgpt.com "Yolov8 object detection + deep sort object tracking | Computer ..."
-[8]: https://www.youtube.com/watch?v=Z3uquMElyzI&utm_source=chatgpt.com "Real-Time Vehicle Tracking & Counting with YOLOv8 – Full ..."
-[9]: https://www.youtube.com/playlist?list=PLgNJO2hghbmhHuhURAGbe6KWpiYZt0AMH&utm_source=chatgpt.com "Build a Facial Recognition App // Deep Learning Project // ..."
-[10]: https://www.youtube.com/watch?v=qwUIFKi4V48&utm_source=chatgpt.com "Real-time Drowsiness Detection Tutorial | Transfer Learning ..."
-[11]: https://www.youtube.com/watch?v=doDUihpj6ro&utm_source=chatgpt.com "Sign Language Detection using ACTION RECOGNITION with ..."
-[12]: https://www.youtube.com/watch?v=QmtSkq3DYko&utm_source=chatgpt.com "Human Activity Recognition using TensorFlow (CNN + LSTM ..."
-[13]: https://www.youtube.com/watch?v=uKyojQjbx4c&utm_source=chatgpt.com "Build a Deep Learning Model that can LIP READ using Python ..."
-[14]: https://www.youtube.com/watch?v=IHq1t7NxS8k&utm_source=chatgpt.com "PyTorch Image Segmentation Tutorial with U-NET: everything ..."
-[15]: https://www.youtube.com/watch?v=EYc3o39437w&utm_source=chatgpt.com "Road Segmentation Using YOLO11-Seg | Train Custom ..."
-[16]: https://www.youtube.com/watch?v=uqlXV8xjBKk&utm_source=chatgpt.com "Advance Project 94: Brain Tumor Segmentation System Using ..."
-[17]: https://github.com/lake-thomas/satellite-image-deep-learning?utm_source=chatgpt.com "lake-thomas/satellite-image-deep-learning"
-[18]: https://m.youtube.com/watch?ref=morioh.com&v=73REqZM1Fy0&utm_source=chatgpt.com "Automatic number plate recognition with Python, Easyocr and ..."
-[19]: https://www.youtube.com/watch?v=wr4vchc42Gw&utm_source=chatgpt.com "Image classification using Vision Transformer (ViT) with your ..."
+[1]: https://labelstud.io/templates/gallery_interfaces?utm_source=chatgpt.com "Label Studio — Gallery of Interfaces templates"
+[2]: https://docs.pytorch.org/tutorials/beginner/basics/intro?utm_source=chatgpt.com "Learn the Basics — PyTorch Tutorials 2.12.0+cu130 documentation"
+[3]: https://mlflow.org/docs/latest/ml/tracking/?utm_source=chatgpt.com "ML Experiment Tracking | MLflow AI Platform"
+[4]: https://www.dvc.org/?utm_source=chatgpt.com "Home – DVC"
+[5]: https://onnxruntime.ai/docs/get-started/with-python.html?utm_source=chatgpt.com "Python | onnxruntime"
+[6]: https://fastapi.tiangolo.com/deployment/docker/?utm_source=chatgpt.com "FastAPI in Containers - Docker - FastAPI"
+[7]: https://docs.ultralytics.com/usage/cli?utm_source=chatgpt.com "Command Line Interface | Ultralytics"
+[8]: https://labelstud.io/templates/use-cases/bbox_quality.html?utm_source=chatgpt.com "Object Detection with Bounding Boxes for Quality Control — Data Labeling"
+[9]: https://docs.ultralytics.com/modes/track?utm_source=chatgpt.com "YOLO Multi-Object Tracking in Video | Ultralytics"
+[10]: https://docs.ultralytics.com/tasks/pose?utm_source=chatgpt.com "Pose Estimation with YOLO | Ultralytics"
+[11]: https://labelstud.io/templates/interfaces-document-ai?utm_source=chatgpt.com "Label Studio — Template for document AI labeling interfaces"
+[12]: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html?highlight=model_selection+train_test_split&utm_source=chatgpt.com "train_test_split — scikit-learn 1.9.0 documentation"
+[13]: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupShuffleSplit.html?utm_source=chatgpt.com "GroupShuffleSplit — scikit-learn 1.9.0 documentation"
+[14]: https://docs.pytorch.org/docs/stable/notes/randomness.html?highlight=reproducibility&utm_source=chatgpt.com "Reproducibility — PyTorch 2.13 documentation"
